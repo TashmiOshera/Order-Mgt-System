@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.tab-button[aria-current="page"] {
+  color: #3559e0;
+  background: #edf1ff;
+}
+
+input,
+select {
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #3559e0;
+  box-shadow: 0 0 0 3px rgb(53 89 224 / 12%);
+}
