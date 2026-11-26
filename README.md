@@ -1,6 +1,6 @@
 <div align="center">
 
-# Tashmi & Kavisha
+
 ### Accessories Management System
 
 **A simple, personal workspace for managing accessories stock, shop orders, invoices, and payments.**
